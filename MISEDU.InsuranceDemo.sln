@@ -1,0 +1,64 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{2CA02A02-B289-44A3-BD97-3DB5B50E91DD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MISEDU.InsuranceDemo.Domain", "src\MISEDU.InsuranceDemo.Domain\MISEDU.InsuranceDemo.Domain.csproj", "{00D4DA30-3BD8-4926-B07F-9EEEDD1DADA3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MISEDU.InsuranceDemo.Contract", "src\MISEDU.InsuranceDemo.Contract\MISEDU.InsuranceDemo.Contract.csproj", "{24F59C77-B493-4783-82A8-ECD50282C04A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MISEDU.InsuranceDemo.Application", "src\MISEDU.InsuranceDemo.Application\MISEDU.InsuranceDemo.Application.csproj", "{C05DCF09-7347-4144-8309-061287613080}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MISEDU.InsuranceDemo.Persistence", "src\MISEDU.InsuranceDemo.Persistence\MISEDU.InsuranceDemo.Persistence.csproj", "{29424D6E-DA70-4290-A20F-5667B0A7FE14}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MISEDU.InsuranceDemo.Api", "src\MISEDU.InsuranceDemo.Api\MISEDU.InsuranceDemo.Api.csproj", "{B20BF396-8EB6-4729-BACA-488A7B074D9B}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{0A33B795-FD8F-474B-9C6D-5684D81ACEF0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MISEDU.InsuranceDemo.Application.Tests", "tests\MISEDU.InsuranceDemo.Application.Tests\MISEDU.InsuranceDemo.Application.Tests.csproj", "{9418E33A-59AB-452D-B395-A998CDAE71E2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{00D4DA30-3BD8-4926-B07F-9EEEDD1DADA3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{00D4DA30-3BD8-4926-B07F-9EEEDD1DADA3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{00D4DA30-3BD8-4926-B07F-9EEEDD1DADA3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{00D4DA30-3BD8-4926-B07F-9EEEDD1DADA3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{24F59C77-B493-4783-82A8-ECD50282C04A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{24F59C77-B493-4783-82A8-ECD50282C04A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{24F59C77-B493-4783-82A8-ECD50282C04A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{24F59C77-B493-4783-82A8-ECD50282C04A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C05DCF09-7347-4144-8309-061287613080}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C05DCF09-7347-4144-8309-061287613080}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C05DCF09-7347-4144-8309-061287613080}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C05DCF09-7347-4144-8309-061287613080}.Release|Any CPU.Build.0 = Release|Any CPU
+		{29424D6E-DA70-4290-A20F-5667B0A7FE14}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{29424D6E-DA70-4290-A20F-5667B0A7FE14}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{29424D6E-DA70-4290-A20F-5667B0A7FE14}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{29424D6E-DA70-4290-A20F-5667B0A7FE14}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B20BF396-8EB6-4729-BACA-488A7B074D9B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B20BF396-8EB6-4729-BACA-488A7B074D9B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B20BF396-8EB6-4729-BACA-488A7B074D9B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B20BF396-8EB6-4729-BACA-488A7B074D9B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9418E33A-59AB-452D-B395-A998CDAE71E2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9418E33A-59AB-452D-B395-A998CDAE71E2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9418E33A-59AB-452D-B395-A998CDAE71E2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9418E33A-59AB-452D-B395-A998CDAE71E2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{00D4DA30-3BD8-4926-B07F-9EEEDD1DADA3} = {2CA02A02-B289-44A3-BD97-3DB5B50E91DD}
+		{24F59C77-B493-4783-82A8-ECD50282C04A} = {2CA02A02-B289-44A3-BD97-3DB5B50E91DD}
+		{C05DCF09-7347-4144-8309-061287613080} = {2CA02A02-B289-44A3-BD97-3DB5B50E91DD}
+		{29424D6E-DA70-4290-A20F-5667B0A7FE14} = {2CA02A02-B289-44A3-BD97-3DB5B50E91DD}
+		{B20BF396-8EB6-4729-BACA-488A7B074D9B} = {2CA02A02-B289-44A3-BD97-3DB5B50E91DD}
+		{9418E33A-59AB-452D-B395-A998CDAE71E2} = {0A33B795-FD8F-474B-9C6D-5684D81ACEF0}
+	EndGlobalSection
+EndGlobal

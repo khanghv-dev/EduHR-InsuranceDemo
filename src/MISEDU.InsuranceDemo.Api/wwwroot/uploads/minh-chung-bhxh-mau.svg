@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="520" viewBox="0 0 820 520">
+  <defs>
+    <linearGradient id="bgBhxh" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f0f9ff" />
+      <stop offset="100%" stop-color="#e0f2fe" />
+    </linearGradient>
+  </defs>
+
+  <rect x="8" y="8" width="804" height="504" rx="16" fill="url(#bgBhxh)" stroke="#0284c7" stroke-width="3" />
+  <rect x="24" y="24" width="772" height="472" rx="10" fill="#ffffff" fill-opacity="0.92" stroke="#bae6fd" stroke-width="1.5" />
+
+  <!-- Watermark MẪU MINH HỌA DEMO -->
+  <g transform="translate(410,275) rotate(-22)">
+    <text x="0" y="0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="54" font-weight="800" fill="#0284c7" fill-opacity="0.12" letter-spacing="4">
+      MẪU MINH HỌA DEMO
+    </text>
+  </g>
+
+  <!-- Header -->
+  <rect x="24" y="24" width="772" height="78" rx="10" fill="#0369a1" />
+  <text x="410" y="56" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#ffffff">
+    TỜ RỜI XÁC NHẬN QUÁ TRÌNH ĐÓNG BẢO HIỂM XÃ HỘI (GIẢ LẬP)
+  </text>
+  <text x="410" y="84" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#bae6fd">
+    TÀI LIỆU MẪU MINH HỌA DEMO - DỮ LIỆU GIẢ LẬP SẠCH 100% PHỤC VỤ BÁO CÁO
+  </text>
+
+  <!-- Badge -->
+  <rect x="610" y="118" width="166" height="30" rx="15" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.2" />
+  <text x="693" y="138" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#b45309">
+    MẪU MINH HỌA DEMO
+  </text>
+
+  <!-- Info section -->
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#0f172a">
+    <text x="52" y="140"><tspan font-weight="700" fill="#334155">Đơn vị tham gia:</tspan> Trường Đại học Minh họa Demo</text>
+    <text x="52" y="170"><tspan font-weight="700" fill="#334155">Mã hồ sơ minh chứng:</tspan> MC-BHXH-DEMO-2026</text>
+    <text x="430" y="170"><tspan font-weight="700" fill="#334155">Loại chứng từ:</tspan> Bản chụp xác nhận quá trình BHXH</text>
+  </g>
+
+  <!-- Table -->
+  <rect x="52" y="198" width="716" height="40" rx="6" fill="#e0f2fe" stroke="#7dd3fc" />
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#0369a1">
+    <text x="72" y="223">Từ tháng</text>
+    <text x="175" y="223">Đến tháng</text>
+    <text x="290" y="223">Đơn vị công tác</text>
+    <text x="560" y="223">Hệ số / Mức đóng</text>
+    <text x="695" y="223">Phụ cấp</text>
+  </g>
+
+  <rect x="52" y="238" width="716" height="48" fill="#ffffff" stroke="#e2e8f0" />
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#1e293b">
+    <text x="72" y="267">01/2020</text>
+    <text x="175" y="267">12/2022</text>
+    <text x="290" y="267">Khoa chuyên môn - ĐH Minh họa Demo</text>
+    <text x="560" y="267">Hệ số: 6.20</text>
+    <text x="695" y="267">0.50</text>
+  </g>
+
+  <rect x="52" y="286" width="716" height="48" fill="#f8fafc" stroke="#e2e8f0" />
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#1e293b">
+    <text x="72" y="315">01/2023</text>
+    <text x="175" y="315">Hiện tại</text>
+    <text x="290" y="315">Khoa chuyên môn - ĐH Minh họa Demo</text>
+    <text x="560" y="315">Hệ số: 6.56</text>
+    <text x="695" y="315">0.50</text>
+  </g>
+
+  <!-- Stamp / Footer -->
+  <text x="52" y="390" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#64748b">
+    * Ghi chú: Tệp ảnh vector (.svg) giả lập dùng để kiểm thử tính năng "Xem minh chứng" trên hệ thống MISEDU.InsuranceDemo.
+  </text>
+
+  <g transform="translate(635,415)">
+    <circle cx="45" cy="30" r="36" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="4,3" />
+    <text x="45" y="27" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#dc2626">XÁC NHẬN</text>
+    <text x="45" y="41" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#dc2626">BẢN DEMO</text>
+  </g>
+</svg>

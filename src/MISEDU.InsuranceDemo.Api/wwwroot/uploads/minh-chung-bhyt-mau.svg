@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="480" viewBox="0 0 820 480">
+  <defs>
+    <linearGradient id="bgBhyt" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ecfdf5" />
+      <stop offset="100%" stop-color="#d1fae5" />
+    </linearGradient>
+  </defs>
+
+  <rect x="8" y="8" width="804" height="464" rx="18" fill="url(#bgBhyt)" stroke="#059669" stroke-width="3" />
+  <rect x="24" y="24" width="772" height="432" rx="12" fill="#ffffff" fill-opacity="0.94" stroke="#a7f3d0" stroke-width="1.5" />
+
+  <!-- Watermark MẪU MINH HỌA DEMO -->
+  <g transform="translate(410,255) rotate(-20)">
+    <text x="0" y="0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="54" font-weight="800" fill="#059669" fill-opacity="0.12" letter-spacing="4">
+      MẪU MINH HỌA DEMO
+    </text>
+  </g>
+
+  <!-- Header -->
+  <rect x="24" y="24" width="772" height="78" rx="12" fill="#047857" />
+  <text x="410" y="56" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#ffffff">
+    THẺ &amp; CHỨNG TỪ ĐÓNG BẢO HIỂM Y TẾ (GIẢ LẬP)
+  </text>
+  <text x="410" y="84" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#a7f3d0">
+    TÀI LIỆU MẪU MINH HỌA DEMO - DỮ LIỆU GIẢ LẬP SẠCH 100% PHỤC VỤ BÁO CÁO
+  </text>
+
+  <!-- Badge -->
+  <rect x="610" y="118" width="166" height="30" rx="15" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.2" />
+  <text x="693" y="138" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#b45309">
+    MẪU MINH HỌA DEMO
+  </text>
+
+  <!-- Card layout -->
+  <rect x="52" y="162" width="140" height="170" rx="10" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.5" />
+  <circle cx="122" cy="220" r="32" fill="#a7f3d0" />
+  <path d="M82 308 C82 274, 162 274, 162 308" fill="#6ee7b7" />
+  <text x="122" y="324" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#047857">
+    ẢNH MẪU DEMO
+  </text>
+
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="14.5" fill="#0f172a">
+    <text x="220" y="185"><tspan font-weight="700" fill="#065f46">Mã chứng từ BHYT:</tspan> BHYT-DEMO-0001234567</text>
+    <text x="220" y="218"><tspan font-weight="700" fill="#065f46">Đơn vị tham gia:</tspan> Trường Đại học Minh họa Demo</text>
+    <text x="220" y="251"><tspan font-weight="700" fill="#065f46">Cơ sở KCB minh họa:</tspan> Bệnh viện Đa khoa Minh họa (Tuyến Demo)</text>
+    <text x="220" y="284"><tspan font-weight="700" fill="#065f46">Thời điểm hưởng:</tspan> Liên tục theo quá trình tham gia BHYT</text>
+    <text x="220" y="317"><tspan font-weight="700" fill="#065f46">Trạng thái hồ sơ:</tspan> Hợp lệ - Đã đối chiếu minh chứng</text>
+  </g>
+
+  <text x="52" y="388" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#64748b">
+    * Ghi chú: Tệp ảnh vector (.svg) giả lập dùng để kiểm thử tính năng "Xem minh chứng" trên hệ thống MISEDU.InsuranceDemo.
+  </text>
+
+  <g transform="translate(635,380)">
+    <circle cx="45" cy="30" r="34" fill="none" stroke="#059669" stroke-width="2" stroke-dasharray="4,3" />
+    <text x="45" y="27" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#059669">ĐỐI CHIẾU</text>
+    <text x="45" y="41" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" fill="#059669">BẢN DEMO</text>
+  </g>
+</svg>
